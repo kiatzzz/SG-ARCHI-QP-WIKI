@@ -1,0 +1,221 @@
+{
+  "main": {
+    "id": "c74edaf077a50dee",
+    "type": "split",
+    "children": [
+      {
+        "id": "e7018ce0874b14b4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6a02bd0f3edc8c48",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "dad07e90bd201bb0",
+    "type": "split",
+    "children": [
+      {
+        "id": "05e0c0a4ff95d135",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "be3602fcfc70de47",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "fbe3896e1ee90231",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "5c4012fdb58b1730",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "95bd2d3e690dd021",
+    "type": "split",
+    "children": [
+      {
+        "id": "1675a8ef89df7272",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2d37c7b87a9e461c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "second-brain/meta/templates.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for templates"
+            }
+          },
+          {
+            "id": "41e5b13a01e70b1b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "second-brain/meta/templates.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from templates"
+            }
+          },
+          {
+            "id": "c7c75c1fab946557",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "b71eb90a9f196db9",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "2ed8f5f41f21e00e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "second-brain/meta/templates.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of templates"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "6a02bd0f3edc8c48",
+  "lastOpenFiles": [
+    "README.md",
+    "Untitled.canvas",
+    "second-brain/wiki/_index.md",
+    "second-brain/wiki/concepts/GFA-Gross-Floor-Area.md",
+    "second-brain/wiki/sources/ura-gfa-handbook.md",
+    "second-brain/wiki/entities/BOA.md",
+    "second-brain/wiki/sources/architects-professional-conduct-ethics-rules.md",
+    "second-brain/wiki/sources/architects-rules-1991.md",
+    "second-brain/wiki/sources/architects-act-1991.md",
+    "second-brain/raw/sources/Architects (Professional Conduct and Ethics) Rules.pdf",
+    "second-brain/raw/sources/Architects Act 1991.pdf",
+    "second-brain/raw/sources/Architects Rules 1991.pdf",
+    "second-brain/wiki/sources/qp-study-submission-checklist.md",
+    "second-brain/raw/sources/singapore_architect_qp_study_submission_checklist.xlsx",
+    "second-brain/wiki/sources/nparks-trees-on-rooftops-guidelines.md",
+    "second-brain/wiki/sources/nparks-skyrise-greenery-handbook.md",
+    "second-brain/wiki/sources/nparks-parks-trees-act-2005.md",
+    "second-brain/raw/sources/Parks and Trees Act 2005.pdf",
+    "raw/Exemptions for building works requiring approval.md",
+    "bot/make-setup-guide.md",
+    "bot/scdf-system-prompt.md",
+    "bot",
+    "raw/Structural Plan submission.md",
+    "raw/Regulatory Requirements for New Buildings and Existing Buildings undergoing Major Additions and Alterations (A&A).md",
+    "second-brain/raw/sources/Building Control Regulations 2003 (1).pdf",
+    "second-brain/raw/sources/Building Control Regulations 2003 (1).pdf.crdownload",
+    "second-brain/raw/sources/Building Control Act 1989.pdf",
+    "second-brain/raw/sources/Building Control Act 1989.pdf.crdownload",
+    "second-brain/raw/sources/README.md",
+    "second-brain/meta/templates.md",
+    "second-brain/wiki/analyses/new-roof-over-exit-staircase-discharge-compliance.md",
+    "second-brain/wiki/analyses/exit-staircase-ground-floor-enclosure-requirement.md",
+    "second-brain/wiki/analyses/pending/new-roof-over-exit-staircase-discharge-compliance.md",
+    "second-brain/wiki/analyses/pending/ST1-staircase-discharge-locker-room-compartmentation.md",
+    "second-brain/wiki/analyses/plastic-ceiling-office-compliance.md",
+    "second-brain/wiki/analyses/manual-locking-device-alarm-link-requirement.md"
+  ]
+}

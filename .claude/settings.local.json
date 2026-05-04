@@ -1,0 +1,47 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls C:/Users/Admin/Dropbox/SG-ARCH-COMPLIANCE-Vault/second-brain/**/)",
+      "mcp__plugin_claude-mem_mcp-search__search",
+      "mcp__plugin_claude-mem_mcp-search__get_observations",
+      "mcp__plugin_claude-mem_mcp-search__smart_outline",
+      "Bash(brew install *)",
+      "Bash(pdftotext --version)",
+      "Read(//opt/homebrew/**)",
+      "Read(//usr/local/bin/**)",
+      "Bash(brew list *)",
+      "Bash(python3 -c \"import pdfplumber; print\\('ok'\\)\")",
+      "Bash(python3 -c \"import pypdf; print\\('ok'\\)\")",
+      "Bash(python3 -c \"import PyPDF2; print\\('ok'\\)\")",
+      "Bash(pip3 install *)",
+      "Bash(python3 *)",
+      "Bash(python3 -c ' *)",
+      "Read(//tmp/**)",
+      "Bash(sort -k6,7)",
+      "WebFetch(domain:www.ura.gov.sg)",
+      "WebFetch(domain:www.nparks.gov.sg)",
+      "Bash(pdftotext /c/Users/Kiat/Dropbox/SG-ARCH-COMPLIANCE-Vault/second-brain/raw/sources/dc22-08-Appendix5-7.pdf -)",
+      "Bash(pdftotext '/c/Users/Kiat/Dropbox/SG-ARCH-COMPLIANCE-Vault/second-brain/raw/sources/circular--revision-of-minor-additions-and-alterations-\\(maa\\)-lodgement-scheme-and-building-plan-fee.pdf' -)",
+      "Bash(pdftotext /c/Users/Kiat/Dropbox/SG-ARCH-COMPLIANCE-Vault/second-brain/raw/sources/cop_on_vehicle_parking_provision_in_development_proposals_2019_edition.pdf -)",
+      "Bash(pdftotext /c/Users/Kiat/Dropbox/SG-ARCH-COMPLIANCE-Vault/second-brain/raw/sources/RT-COP_V2.0_April_2019.pdf -)",
+      "Bash(pdftotext /c/Users/Kiat/Dropbox/SG-ARCH-COMPLIANCE-Vault/second-brain/raw/sources/guidelines-greenery-provision-tree-conservation-developments-version-5.pdf -)",
+      "Bash(pdftotext \"C:/Users/Kiat/Dropbox/SG-ARCH-COMPLIANCE-Vault/second-brain/raw/sources/circular--revision-of-minor-additions-and-alterations-\\(maa\\)-lodgement-scheme-and-building-plan-fee.pdf\" -)",
+      "Bash(pdftotext \"C:/Users/Kiat/Dropbox/SG-ARCH-COMPLIANCE-Vault/second-brain/raw/sources/dc22-08-Appendix5-7.pdf\" -)",
+      "Bash(pdftotext \"C:/Users/Kiat/Dropbox/SG-ARCH-COMPLIANCE-Vault/second-brain/raw/sources/cop_on_vehicle_parking_provision_in_development_proposals_2019_edition.pdf\" -)",
+      "Bash(pdftotext \"C:/Users/Kiat/Dropbox/SG-ARCH-COMPLIANCE-Vault/second-brain/raw/sources/RT-COP_V2.0_April_2019.pdf\" -)",
+      "Bash(pdftotext \"C:/Users/Kiat/Dropbox/SG-ARCH-COMPLIANCE-Vault/second-brain/raw/sources/guidelines-greenery-provision-tree-conservation-developments-version-5.pdf\" -)",
+      "mcp__plugin_claude-mem_mcp-search__smart_search",
+      "Bash(Get-Content *)",
+      "PowerShell(Get-Content \"C:\\\\Users\\\\Admin\\\\Dropbox\\\\SG-ARCH-COMPLIANCE-Vault\\\\second-brain\\\\CLAUDE.md\" | Select-String -Pattern \"lang|chinese|简体\" | Select-Object LineNumber, Line; Write-Host \"---\"; \\(Get-Content \"C:\\\\Users\\\\Admin\\\\Dropbox\\\\SG-ARCH-COMPLIANCE-Vault\\\\second-brain\\\\CLAUDE.md\"\\).Count)",
+      "PowerShell(Get-Content \"C:\\\\Users\\\\Admin\\\\Dropbox\\\\SG-ARCH-COMPLIANCE-Vault\\\\second-brain\\\\CLAUDE.md\" -Raw | Select-String -Pattern \"\\(?i\\)lang|chinese|english|response|primary\" -AllMatches | ForEach-Object { $_.Matches } | Select-Object Value)",
+      "PowerShell(Get-Content *)",
+      "WebSearch",
+      "WebFetch(domain:info.corenet.gov.sg)",
+      "WebFetch(domain:www1.bca.gov.sg)",
+      "WebFetch(domain:www.scdf.gov.sg)"
+    ]
+  },
+  "enabledPlugins": {
+    "andrej-karpathy-skills@karpathy-skills": true
+  }
+}

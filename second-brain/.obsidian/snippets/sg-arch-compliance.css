@@ -1,0 +1,55 @@
+/* SG ARCH COMPLIANCE — Obsidian CSS Snippet */
+/* File: .obsidian/snippets/sg-arch-compliance.css */
+
+/* ── Tag colour badges ─────────────────────────────────────────── */
+.tag[href="#URA"]       { background: #1a6b3a; color: #fff; }
+.tag[href="#BCA"]       { background: #0d47a1; color: #fff; }
+.tag[href="#SCDF"]      { background: #b71c1c; color: #fff; }
+.tag[href="#PUB"]       { background: #01579b; color: #fff; }
+.tag[href="#NEA"]       { background: #2e7d32; color: #fff; }
+.tag[href="#NParks"]    { background: #33691e; color: #fff; }
+.tag[href="#LTA"]       { background: #e65100; color: #fff; }
+.tag[href="#HDB"]       { background: #4a148c; color: #fff; }
+.tag[href="#JTC"]       { background: #827717; color: #fff; }
+.tag[href="#DSTA"]      { background: #37474f; color: #fff; }
+.tag[href="#SCDF"]      { background: #c62828; color: #fff; }
+
+/* ── Checklist item colours ──────────────────────────────────────*/
+/* Unchecked = normal; checked = green tick */
+.contains-task-list li.task-list-item input[type="checkbox"]:checked + p {
+  color: #2e7d32;
+}
+
+/* ── Callout: agency ─────────────────────────────────────────────*/
+.callout[data-callout="agency"] {
+  --callout-color: 26, 107, 58;
+  --callout-icon: lucide-building-2;
+}
+
+/* ── Callout: warning ────────────────────────────────────────────*/
+.callout[data-callout="warning"] {
+  --callout-color: 230, 81, 0;
+}
+
+/* ── Callout: pitfall ────────────────────────────────────────────*/
+.callout[data-callout="pitfall"] {
+  --callout-color: 183, 28, 28;
+  --callout-icon: lucide-alert-triangle;
+}
+
+/* ── Checklist table zebra rows ─────────────────────────────────*/
+.markdown-preview-view table tr:nth-child(even) {
+  background-color: rgba(0, 0, 0, 0.04);
+}
+
+/* ── H2 section divider line ─────────────────────────────────────*/
+.markdown-preview-view h2 {
+  border-bottom: 2px solid #1a6b3a;
+  padding-bottom: 4px;
+}
+
+/* ── Frontmatter type badge ──────────────────────────────────────*/
+.frontmatter-container .frontmatter-section-label {
+  font-weight: bold;
+  color: #555;
+}
